@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family:"Poppins",sans-serif ;
+    scroll-behavior: smooth;
+}
+
+.home{
+    height: 100vh;
+     background-image:linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)), url("./assets/酒店相册\ -\ 深圳蛇口希尔顿南海酒店.jfif");
+     background-size: cover;
+     background-position: center;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 80px;
+}
+.navbar{
+    background-color: bisque;
+    padding: 15px 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    left: 25px;
+    border-radius: 20px;
+
+}
+.logo{
+    font-size: 30px;
+}
+.logo span{
+    color: rgb(141, 110, 69);
+}
+ .links-list{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 50px;
+
+ }
+ .links-list li a{
+    text-decoration: none;
+    color: rgb(94, 76, 53);
+    font-size: 20px;
+    font-weight: 500;
+ }
+ .links-list li a:hover{
+    color: rgb(56, 25, 25);
+ }
+ .left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+ }
+ .left h1{
+    font-size: 50px;
+    color:aliceblue;
+
+ }
+ .left p{
+    color: white;
+ }
+ .left button ,.btn{
+     padding: 10px 40px;
+     border-radius: 20px;
+     font-size: 18px;
+     background-color: burlywood;
+     color: aliceblue;
+ }
+
+
+ .left button:hover{
+    background-color: aliceblue;
+    color: burlywood;
+    cursor: pointer;
+ }
+ .right img {
+    width: 300px;
+   
+ }
+ .About{
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   align-items: center;
+   padding: 25px;
+   gap: 25px;
+ }
+ .About-right img{
+   width: 400px;
+   border-radius: 20px;
+ }
+ .Contact{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content:center;
+   gap: 20px;
+ }
+ .Contact form{
+   border: 2px solid rgb(75, 56, 30);
+   border-radius:10px ;
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+ }
+ .form-input{
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+ }
+
+.form-input label{
+   font-weight: 500;
+}
+.input{
+   width: 500px;
+     outline: none;
+     padding: 10px;
+     border-radius: 7px;
+     border: none;
+     background-color: rgba(0, 0, 0, 0.1);
+}
+.footer{
+   background-color: rgb(56, 43, 26);
+   color: aliceblue;
+   padding: 25px;
+   text-align: center;
+   margin-top: 20px;
+}
+
+.Menu-right img{
+   width: 150px;
+   border-radius: 20px;
+ 
+}
+.Menu-left img{
+   width: 150px;
+   border-radius: 20px;
+}
+
+ .Menu-left{
+   display: grid;
+   flex-direction:column;
+   align-items: center;
+   justify-content:space-between;
+   gap: 10px;
+   text-align:left;
+   padding: 30px;
+   grid-template-columns: 1fr 1fr;
+   font-weight: 500;
+  
+ 
+ }
+ .Menu-right{
+   display: grid;
+   flex-direction:column;
+   align-items: center;
+   justify-content:space-between;
+   gap: 10px;
+   text-align:left;
+   padding: 30px;
+   font-weight: 500;
+   grid-template-columns: 1fr 1fr;
+ }
+ @media(max-width:700px){
+   .navbar{
+      padding: 5px 5px;
+      top:5px;
+      right: 20px;
+      left: 20px;
+
+   }
+   .links-list{
+      gap:5px;
+   }
+   .home{
+      flex-direction: column;
+      gap: 20px;
+      padding: 100px 20px;
+   }
+   .left{
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+   }
+    .About{
+      grid-template-columns: 1fr;
+    }
+    .About-left{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .input{
+      width: 200px;
+    }
+    .Menu-left{
+      display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+   }
+.Menu-right{
+   display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+   }
+}
+    
+
+  
+ 
+ 
+
+ 
